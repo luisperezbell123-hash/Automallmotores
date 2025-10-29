@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Auto Mall</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background-color: #b22222;
+      color: white;
+      padding: 1.5rem 0;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+    }
+
+    header .logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .bienvenida {
+      text-align: center;
+      margin: 2rem auto;
+      max-width: 800px;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      padding: 0 1rem;
+    }
+
+    /* CARRUSEL EJECUTIVOS */
+    .ejecutivos-container {
+      overflow: hidden;
+      width: 100%;
+      background-color: #fff;
+      padding: 2rem 0;
+    }
+
+    .ejecutivos {
+      display: flex;
+      gap: 2rem;
+      width: max-content;
+      animation: scroll 30s linear infinite;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .card {
+      background-color: white;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 1rem;
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    .card:hover { transform: scale(1.05); }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .phone {
+      font-weight: bold;
+      margin-top: 0.4rem;
+      color: #111;
+    }
+
+    .btn {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      margin-top: 0.4rem;
+      font-size: 0.9rem;
+    }
+
+    .facebook { background-color: #1877f2; }
+    .whatsapp { background-color: #25d366; }
+
+    .motores {
+      text-align: center;
+      padding: 3rem 1rem;
+      background-color: #fff;
+    }
+
+    .motores p {
+      max-width: 900px;
+      margin: 0 auto 2rem auto;
+      font-size: 1.2rem;
+      line-height: 1.7;
+    }
+
+    .sucursales {
+      margin-top: 2rem;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #b22222;
+    }
+
+    .sucursales ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 1rem;
+      font-size: 1.1rem;
+    }
+
+    .sucursales ul li {
+      margin-bottom: 6px;
+    }
+
+    /* Carrusel Motores */
+    .galeria-container {
+      overflow: hidden;
+      width: 100%;
+      padding-bottom: 2rem;
+    }
+
+    .galeria {
+      display: flex;
+      gap: 1.5rem;
+      width: max-content;
+      animation: scroll-motores 25s linear infinite;
+    }
+
+    @keyframes scroll-motores {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .galeria img {
+      width: 280px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background-color: #b22222;
+      color: white;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img class="logo" src="logo negro.jpg">
+  <span>AUTOMALL CHILE</span>
+  <img class="logo" src="logo negro.jpg">
+</header>
+
+<section class="bienvenida">
+  <p>Bienvenido a <strong>AutoMall</strong>, donde contamos con todo tipo de motores.</p>
+</section>
+
+<div class="ejecutivos-container">
+  <div class="ejecutivos">
+
+    <!-- Primera pasada -->
+    <div class="card">
+      <img src="LUIS LOGO.jpg">
+      <h3>Luis Nazaret Pérez</h3>
+      <p class="phone">+56 9 6312 1204</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/1CbnBrFnGg/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56963121204" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="JEAN PIERRI.jpg">
+      <h3>Jeanpierri Valencia</h3>
+      <p class="phone">+56 9 6312 1125</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/1CNVQoCUpM/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56963121125" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="YOSELIN.jpg">
+      <h3>Yoselin Abariojo</h3>
+      <p class="phone">+56 9 2259 7717</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/16tAuEwp6C/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56922597717" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="WILLI.jpg">
+      <h3>Wilson Putan</h3>
+      <p class="phone">+56 9 3070 1208</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/16GprXjkuF/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56930701208" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="YOLEIDA.jpg">
+      <h3>Yoleida Ortega</h3>
+      <p class="phone">+56 9 9531 1707</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/1a2oxbC1KC/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56995311707" target="_blank">WhatsApp</a>
+    </div>
+
+    <!-- Segunda pasada duplicada -->
+    <div class="card">
+      <img src="LUIS LOGO.jpg">
+      <h3>Luis Nazaret Pérez</h3>
+      <p class="phone">+56 9 6312 1204</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/1CbnBrFnGg/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56963121204" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="JEAN PIERRI.jpg">
+      <h3>Jeanpierri Valencia</h3>
+      <p class="phone">+56 9 6312 1125</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/1CNVQoCUpM/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56963121125" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="YOSELIN.jpg">
+      <h3>Yoselin Abariojo</h3>
+      <p class="phone">+56 9 2259 7717</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/16tAuEwp6C/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56922597717" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="WILLI.jpg">
+      <h3>Wilson Putan</h3>
+      <p class="phone">+56 9 3070 1208</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/16GprXjkuF/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56930701208" target="_blank">WhatsApp</a>
+    </div>
+
+    <div class="card">
+      <img src="YOLEIDA.jpg">
+      <h3>Yoleida Ortega</h3>
+      <p class="phone">+56 9 9531 1707</p>
+      <a class="btn facebook" href="https://www.facebook.com/share/1a2oxbC1KC/" target="_blank">Facebook</a>
+      <a class="btn whatsapp" href="https://wa.me/56995311707" target="_blank">WhatsApp</a>
+    </div>
+
+  </div>
+</div>
+
+<section class="motores">
+  <p>
+    En <strong>AutoMall</strong> trabajamos con motores importados directamente desde <strong>Dubái, Japón, Corea, China y Estados Unidos</strong>.  
+    Nos especializamos en motores de <strong>baja y alta cilindrada</strong> para autos, camionetas y maquinaria.  
+    Cada motor es inspeccionado y probado para garantizar <strong>rendimiento, durabilidad y confianza real</strong>.
+    <br><br>
+    🚛 <strong>Enviamos a todo Chile</strong> con despacho rápido y seguro.  
+    💯 Te asesoramos para encontrar el motor perfecto para tu vehículo.
+  </p>
+
+  <div class="sucursales">
+    NUESTRAS SUCURSALES:
+    <ul>
+      <li>🏛 Casa Matriz: <strong>Alto Hospicio</strong></li>
+      <li>📍 Santiago</li>
+      <li>📍 Talca</li>
+      <li>📍 Temuco</li>
+      <li>📍 Puerto Montt</li>
+    </ul>
+  </div>
+
+  <div class="galeria-container">
+    <div class="galeria">
+      <img src="p5at.jpg">
+      <img src="p4at.jpg">
+      <img src="d6ea.jpg">
+      <img src="6bt.jpg">
+
+      <img src="p5at.jpg">
+      <img src="p4at.jpg">
+      <img src="d6ea.jpg">
+      <img src="6bt.jpg">
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Auto Mall - Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
